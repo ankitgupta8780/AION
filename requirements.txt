@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+playwright
+requests
+beautifulsoup4
+google-generativeai
+python-dotenv
+pyjwt
+bcrypt
